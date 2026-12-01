@@ -5,11 +5,11 @@ Use when the keyboard stops connecting (mouse may still work).
 
 1. Make sure the keyboard has working batteries and the power switch is ON.
 2. Plug the USB receiver into the PC.
+   IMPORTANT: Keep the keyboard close to the USB port where the receiver is plugged in.
 3. Right away, press and hold Esc + K on the keyboard.
 4. The indicator light blinks - the keyboard is in pairing mode.
 5. When the light stops blinking, the keyboard is paired and ready to use.
 
 Tips if it doesn't work:
-- Keep the keyboard close to the receiver while pairing.
 - Try another USB port, then repeat steps 2-5.
 - If no light comes on at all, replace the batteries.
