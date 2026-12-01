@@ -1,0 +1,15 @@
+Fix Swapped @ and " Keys (Windows Keyboard Layout)
+==================================================
+
+Problem: Shift + 2 types " and Shift + ' types @ (also # \ wrong).
+Cause:   Windows is set to the UK layout, but the keyboard is US layout.
+
+Fix:
+1. Press Windows key + Space. If "ENG US" is listed, select it - done.
+2. Otherwise open Settings > Time & language > Language & region.
+3. Next to your language (e.g. English), click ... > Language options.
+4. Under Keyboards, click "Add a keyboard" and choose "US (QWERTY)".
+5. In the same list, click ... > Remove next to "United Kingdom"
+   so Windows doesn't switch back.
+
+Check: Shift + 2 should type @ and Shift + ' should type ".
